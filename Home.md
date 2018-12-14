@@ -10,11 +10,9 @@ Some fundamental workflow todos and todos NOT:
 
 4) **Do** **Not** do git **Push** origin **Development**
 
-5) **Once** you have **successfully pushed**, please come onto **github**, and "**start a pull request**" OR "**create a new pull request**" ****for the newly **pushed** **branch commit**.
+5) Someone will then be tasked with reviewing the pushed code, and if all is clear, the commit gets MERGED into DEVELOPMENT.
 
-6) Someone will then be tasked with reviewing the pushed code, and if all is clear, the commit gets MERGED into DEVELOPMENT.
-
-7) Then **click watch** button **at** the **top of** the your **github** screen, so you can be kept informed of any new activity on this repo.
+6) Then **click watch** button **at** the **top of** the your **github** screen, so you can be kept informed of any new activity on this repo.
 
 I am sure all or most of you are already aware, but we have welcomed some new team members so it is always necessary to have a guidance note which outlines a few basics of what the setup is.
 
